@@ -53,11 +53,20 @@
 
 ---
 
+
+## 🚀 Featured Projects
+
+| Project | Description |
+| ------- | ----------- |
+| [HSI Based Tissue Perfusion & Giloblastroma Tumor Detection ](https://github.com/umasagar-shivanadhula/Hyperspectral-Medical-AI) | A hyperspectral image classification project using machine learning and deep learning techniques |
+| [NLP Text Analysis App](https://github.com/umasagar-shivanadhula/Nlp-text-analysis-app) | A collection of natural language processing projects and experiments built with Python|
+| [The Run Bun](https://github.com/umasagar-shivanadhula/The-Run-Bun) | A responsive bakery website built with React. |
+
+---
+
+
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=umasagar-shivanadhula&theme=dark&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub statistics" />
-</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=umasagar-shivanadhula&theme=dark&hide_border=false" alt="GitHub contribution streak" />
@@ -69,19 +78,12 @@
 
 ---
 
+[![Space shooter contribution graph](https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif)](https://github.com/czl9707/gh-space-shooter)
+
+
+
+---
+
+
 <p align="center">⭐ Thanks for visiting my profile. Let's connect!</p>
 
-<!--
-**umasagar-shivanadhula/umasagar-shivanadhula** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
