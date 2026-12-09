@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Uma Sagar</h1>
 
-<h3 align="center">Aspiring Python Full Stack Developer | Python • FastAPI • React • SQL</h3>
+<h3 align="center">Python Developer | Machine Learning • NLP • Computer Vision • Web Apps</h3>
 
 <p align="center">
   <a href="https://umasagar-shivanadhula.github.io/umasagar-shivanadhula/"><img src="https://img.shields.io/badge/Portfolio-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
