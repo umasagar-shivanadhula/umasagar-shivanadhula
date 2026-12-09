@@ -58,7 +58,7 @@
 
 | Project | Description |
 | ------- | ----------- |
-| [HSI Based Tissue Perfusion & Giloblastroma Tumor Detection ](https://github.com/umasagar-shivanadhula/Hyperspectral-Medical-AI) | A hyperspectral image classification project using machine learning and deep learning techniques |
+| [HSI Based Tissue Perfusion & Glioblastoma Tumor Detection ](https://github.com/umasagar-shivanadhula/Hyperspectral-Medical-AI) | A hyperspectral image classification project using machine learning and deep learning techniques |
 | [NLP Text Analysis App](https://github.com/umasagar-shivanadhula/Nlp-text-analysis-app) | A collection of natural language processing projects and experiments built with Python|
 | [The Run Bun](https://github.com/umasagar-shivanadhula/The-Run-Bun) | A responsive bakery website built with React. |
 
