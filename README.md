@@ -14,7 +14,7 @@
 ## 📌 About Me
 
 - 🎓 **B.Tech in Computer Science and Engineering (AI & ML)** graduate
-- 💻 Aspiring **Python Full Stack Developer**
+- 💻 Aspiring **Python Developer**
 - 🌐 **Passionate about full stack web development with Python**
 - ⚙️ Tech focus: **Python, FastAPI, React and SQL**
 - 📫 Reach me at **sagarshivanadhula@gmail.com**
