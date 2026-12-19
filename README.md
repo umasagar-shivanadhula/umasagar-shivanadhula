@@ -72,9 +72,6 @@
   <img src="https://streak-stats.demolab.com/?user=umasagar-shivanadhula&theme=dark&hide_border=false" alt="GitHub contribution streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=umasagar-shivanadhula&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Most used languages" />
-</p>
 
 ---
 
